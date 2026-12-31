@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="banner.svg" alt="Hello, World! I'm Tania. Making machines see, learn and ship ideas. CSE graduate in Dhaka, open to work in AI/ML, computer vision and data" width="100%">
+<img src="Tania.svg" alt="Hello, World! I'm Tania. Making machines see, learn and ship ideas. CSE graduate in Dhaka, open to work in AI/ML, computer vision and data" width="100%">
  
 ![Open to AI / ML](https://img.shields.io/badge/Open_to_AI_%2F_ML-7C3AED?style=flat-square) ![Data](https://img.shields.io/badge/Data-0F766E?style=flat-square) ![Software roles](https://img.shields.io/badge/Software_roles-1D4ED8?style=flat-square)
  
